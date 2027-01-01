@@ -1,0 +1,74 @@
+<Application x:Class="Asmr.App"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ShutdownMode="OnMainWindowClose">
+ <Application.Resources>
+  <Style TargetType="Window">
+    <Setter Property="FontFamily" Value="Microsoft YaHei UI"/>
+    <Setter Property="Background" Value="#110F13"/>
+    <Setter Property="Foreground" Value="#FFF6F6"/>
+    <Setter Property="FontSize" Value="14"/>
+    <Setter Property="TextOptions.TextFormattingMode" Value="Display"/>
+  </Style>
+  <Style TargetType="Button">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="Foreground" Value="#FFF7FA"/>
+    <Setter Property="Padding" Value="11,8"/>
+    <Setter Property="Cursor" Value="Hand"/>
+    <Setter Property="VerticalContentAlignment" Value="Center"/>
+    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+    <Setter Property="Template">
+      <Setter.Value><ControlTemplate TargetType="Button">
+        <Border CornerRadius="9" Background="{TemplateBinding Background}">
+         <Border x:Name="shine" CornerRadius="9" Background="Transparent" Padding="{TemplateBinding Padding}">
+           <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
+         </Border>
+        </Border>
+        <ControlTemplate.Triggers>
+         <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="shine" Property="Background" Value="#1DFFFFFF"/></Trigger>
+         <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="shine" Property="Background" Value="#2DFFFFFF"/></Trigger>
+         <Trigger Property="IsPressed" Value="True"><Setter TargetName="shine" Property="Background" Value="#43000000"/></Trigger>
+         <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".36"/></Trigger>
+        </ControlTemplate.Triggers>
+      </ControlTemplate></Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="TextBox">
+    <Setter Property="Foreground" Value="White"/><Setter Property="CaretBrush" Value="White"/>
+    <Setter Property="FontSize" Value="14"/><Setter Property="Padding" Value="10,7"/>
+    <Setter Property="Background" Value="#29242A"/><Setter Property="BorderBrush" Value="#483A45"/>
+    <Setter Property="VerticalContentAlignment" Value="Center"/>
+  </Style>
+  <Style TargetType="Slider">
+    <Setter Property="Foreground" Value="#ED506C"/><Setter Property="Height" Value="24"/>
+    <Setter Property="VerticalAlignment" Value="Center"/><Setter Property="IsMoveToPointEnabled" Value="True"/>
+    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Slider">
+      <Grid Background="Transparent">
+       <Track x:Name="PART_Track">
+        <Track.DecreaseRepeatButton><RepeatButton Command="Slider.DecreaseLarge" Background="{TemplateBinding Foreground}">
+         <RepeatButton.Template><ControlTemplate TargetType="RepeatButton"><Border Height="3" Background="{TemplateBinding Background}" CornerRadius="2"/></ControlTemplate></RepeatButton.Template>
+        </RepeatButton></Track.DecreaseRepeatButton>
+        <Track.Thumb><Thumb Width="11" Cursor="Hand">
+         <Thumb.Template><ControlTemplate TargetType="Thumb"><Ellipse Fill="White" Width="10" Height="10"/></ControlTemplate></Thumb.Template>
+        </Thumb></Track.Thumb>
+        <Track.IncreaseRepeatButton><RepeatButton Command="Slider.IncreaseLarge">
+         <RepeatButton.Template><ControlTemplate TargetType="RepeatButton"><Border Height="3" Background="#42FFFFFF" CornerRadius="2"/></ControlTemplate></RepeatButton.Template>
+        </RepeatButton></Track.IncreaseRepeatButton>
+       </Track>
+      </Grid>
+    </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="ScrollViewer">
+    <Setter Property="VerticalScrollBarVisibility" Value="Auto"/>
+    <Setter Property="HorizontalScrollBarVisibility" Value="Disabled"/>
+    <Setter Property="PanningMode" Value="VerticalOnly"/>
+  </Style>
+  <Style TargetType="ScrollBar">
+    <Setter Property="Width" Value="8"/>
+    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ScrollBar">
+     <Track x:Name="PART_Track" Orientation="Vertical" IsDirectionReversed="True">
+      <Track.Thumb><Thumb><Thumb.Template><ControlTemplate TargetType="Thumb"><Border Background="#44BCACC1" CornerRadius="4" Margin="1"/></ControlTemplate></Thumb.Template></Thumb></Track.Thumb>
+     </Track>
+    </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Application.Resources>
+</Application>

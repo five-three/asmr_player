@@ -1,0 +1,89 @@
+{
+  "version": "0.1.0",
+  "scope": "work",
+  "groups": [
+    {
+      "id": "role",
+      "name": "角色身份",
+      "tags": [
+        { "id": "maid", "name": "女仆", "aliases": ["女僕", "メイド", "maid"] },
+        { "id": "nurse", "name": "护士", "aliases": ["護士", "护士小姐", "ナース", "看護師", "nurse"] },
+        { "id": "teacher", "name": "教师", "aliases": ["老师", "教師", "女教師", "teacher"] },
+        { "id": "secretary", "name": "秘书", "aliases": ["秘書", "secretary"] },
+        { "id": "elf", "name": "精灵", "aliases": ["精靈", "エルフ", "elf"] },
+        { "id": "succubus", "name": "魅魔", "aliases": ["サキュバス", "succubus"] },
+        { "id": "robot", "name": "机器人", "aliases": ["機器人", "ロボット", "robot"] },
+        { "id": "witch", "name": "魔女", "aliases": ["witch"] }
+      ]
+    },
+    {
+      "id": "trait",
+      "name": "人物属性",
+      "tags": [
+        { "id": "older", "name": "年上", "aliases": ["年上女性"] },
+        { "id": "oneesan", "name": "御姐", "aliases": ["御姉系", "お姉さん系", "御姐系"] },
+        { "id": "tsundere", "name": "傲娇", "aliases": ["傲嬌", "ツンデレ", "tsundere"] },
+        { "id": "yandere", "name": "病娇", "aliases": ["病嬌", "ヤンデレ", "yandere"] },
+        { "id": "airhead", "name": "天然", "aliases": ["天然呆", "天然ボケ"] },
+        { "id": "scheming", "name": "腹黑", "aliases": ["腹黒", "腹黒い"] },
+        { "id": "assertive", "name": "强势", "aliases": ["強勢", "気が強い", "強気"] },
+        { "id": "gentle", "name": "温柔", "aliases": ["溫柔", "優しい", "gentle"] },
+        { "id": "denpa", "name": "电波系", "aliases": ["電波系"] }
+      ]
+    },
+    {
+      "id": "relationship",
+      "name": "人物关系",
+      "tags": [
+        { "id": "partner", "name": "恋人", "aliases": ["戀人", "情侣", "女友", "女朋友", "彼女", "恋人同士"] },
+        { "id": "wife", "name": "妻子", "aliases": ["妻", "老婆", "wife"] },
+        { "id": "childhood-friend", "name": "青梅竹马", "aliases": ["青梅竹馬", "幼なじみ", "幼馴染"] },
+        { "id": "stranger", "name": "陌生人", "aliases": ["見知らぬ人", "stranger"] },
+        { "id": "superior-subordinate", "name": "上下级", "aliases": ["上下級", "上司与下属", "上司と部下"] },
+        { "id": "master-servant", "name": "主仆", "aliases": ["主僕", "主従", "主従関係"] }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "剧情题材",
+      "tags": [
+        { "id": "pure-love", "name": "纯爱", "aliases": ["純愛", "pure love"] },
+        { "id": "ntr", "name": "NTR", "aliases": ["寝取られ", "ネトラレ", "netorare"] },
+        { "id": "reverse-ntr", "name": "逆NTR", "aliases": ["逆 NTR", "逆寝取られ", "reverse NTR"] },
+        { "id": "hypnosis", "name": "催眠", "aliases": ["催眠术", "催眠術", "hypnosis"] },
+        { "id": "fantasy", "name": "幻想", "aliases": ["奇幻", "ファンタジー", "fantasy"] },
+        { "id": "yuri", "name": "百合", "aliases": ["ユリ", "yuri"] },
+        { "id": "harem", "name": "后宫", "aliases": ["後宮", "ハーレム", "harem"] },
+        { "id": "slice-of-life", "name": "日常", "aliases": ["日常/生活", "日常系", "slice of life"] }
+      ]
+    },
+    {
+      "id": "sound",
+      "name": "声音表现",
+      "tags": [
+        { "id": "whisper", "name": "耳语", "aliases": ["耳語", "低语", "低語", "囁き", "ささやき", "whisper", "whispering"] },
+        { "id": "ear-blowing", "name": "吹耳", "aliases": ["耳吹", "耳吹き", "耳ふー", "ear blowing"] },
+        { "id": "ear-cleaning", "name": "掏耳", "aliases": ["采耳", "採耳", "挖耳", "耳かき", "耳掻き", "ear cleaning"] },
+        { "id": "breathing", "name": "吐息", "aliases": ["呼吸声", "呼吸聲", "息遣い", "breathing"] },
+        { "id": "heartbeat", "name": "心跳", "aliases": ["心音", "心跳声", "heartbeat"] },
+        { "id": "massage", "name": "按摩", "aliases": ["マッサージ", "massage"] },
+        { "id": "onomatopoeia", "name": "拟声", "aliases": ["擬聲", "拟声词", "オノマトペ", "擬音語"] },
+        { "id": "sleep-companion", "name": "陪睡", "aliases": ["添い寝", "添寝"] }
+      ]
+    },
+    {
+      "id": "interaction",
+      "name": "互动偏好",
+      "tags": [
+        { "id": "leading", "name": "主导", "aliases": ["主導", "主導的"] },
+        { "id": "passive", "name": "被动", "aliases": ["被動", "受け身", "passive"] },
+        { "id": "dominance", "name": "支配", "aliases": ["dominance"] },
+        { "id": "submission", "name": "服从", "aliases": ["服從", "服従", "submission"] },
+        { "id": "verbal-teasing", "name": "言语挑逗", "aliases": ["言語挑逗", "言语调戏", "verbal teasing"] },
+        { "id": "pampering", "name": "宠溺", "aliases": ["寵溺", "甘やかし", "pampering"] },
+        { "id": "command", "name": "命令", "aliases": ["命令口調", "command"] },
+        { "id": "seduction", "name": "诱惑", "aliases": ["誘惑", "seduction"] }
+      ]
+    }
+  ]
+}

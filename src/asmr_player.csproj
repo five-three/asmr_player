@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <VlcWindowsX86Enabled>false</VlcWindowsX86Enabled>
+    <VlcWindowsArm64Enabled>false</VlcWindowsArm64Enabled>
+    <SelfContained>true</SelfContained>
+    <Version>0.1.1</Version>
+    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="LibVLCSharp" Version="3.10.2" />
+    <PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.24" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" />
+    <PackageReference Include="TagLibSharp" Version="2.3.0" />
+    <None Update="Resources\welcome.jpg" TargetPath="welcome.jpg" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never"/>
+    <Compile Include="..\tests\SelfTest.cs" Link="Tests\SelfTest.cs" />
+    <VlcWindowsX64IncludeFiles Include="libvlc.dll;libvlccore.dll;hrtfs\%2A%2A;plugins\access\libfilesystem_plugin.dll;plugins\audio_filter\%2A%2A;plugins\audio_mixer\%2A%2A;plugins\audio_output\%2A%2A;plugins\codec\%2A%2A;plugins\d3d11\%2A%2A;plugins\d3d9\%2A%2A;plugins\demux\%2A%2A;plugins\logger\%2A%2A;plugins\misc\%2A%2A;plugins\packetizer\%2A%2A;plugins\stream_filter\%2A%2A;plugins\video_chroma\%2A%2A;plugins\video_filter\%2A%2A;plugins\video_output\%2A%2A"/>
+    <VlcWindowsX64ExcludeFiles Include="plugins\demux\libplaylist_plugin.dll;plugins\demux\libadaptive_plugin.dll;plugins\demux\libdemux_chromecast_plugin.dll" />
+    <None Include="..\tags.json" Link="tags.json" CopyToOutputDirectory="PreserveNewest"/>
+    <None Include="..\LICENSE" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always"/>
+  </ItemGroup>
+</Project>
